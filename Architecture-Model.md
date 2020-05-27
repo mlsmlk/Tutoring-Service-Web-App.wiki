@@ -1,4 +1,4 @@
-![Architecture Model](https://github.com/McGill-ECSE321-Fall2019/project-group-7/blob/master/Images/Architecture%20Model%20v3.jpg)
+![Architecture Model](https://github.com/mlsmlk/Tutoring/wiki/blob/master/Images/Architecture%20Model%20v3.jpg)
 
 # Table of Contents  
 * [Frontend](#Frontend)  
